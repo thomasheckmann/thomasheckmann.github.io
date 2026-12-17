@@ -1,5 +1,3 @@
-#
-
 # ZXInfo API
 The ZXInfo API enables developers to build websites and applications using historical data spanning more than 40 years of Sinclair home computers and compatible systems. The data is sourced from [ZXDB](https://github.com/zxdb/ZXDB), an open database of historical information about Sinclair machines.
 
